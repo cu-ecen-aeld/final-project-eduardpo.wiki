@@ -42,4 +42,4 @@ TBD: Fill in this section for group projects, delete it for individual projects
 TBD: list members.  List high level role in the project for each member
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+Final Project Schedule Page: [schedule_page_link](https://github.com/users/eduardpo/projects/5/views/1)
