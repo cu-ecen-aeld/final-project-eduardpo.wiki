@@ -1,45 +1,54 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+Final project will implement: **Doorbell security camera**.
+<br />Resulting product will support Infra red movement detection with video cupturing.
+<br />Based on upcoming research it might also have support for Face recogniiton (tentatively).
+<br />It can also be used as a home security camera that will send alerts.
+
+## Components:
+1. raspberrypi 4b
+2. Pasive Infrared sensor (PIR).
+3. Raspberry PI Camera Module V2.
+4. Raspberry Pi 4 Case Fan.
+5. Case for PIR sensor and raspberry PI Cameras.
+
+![](https://www.geeky-gadgets.com/wp-content/uploads/2022/08/project-layout.webp)
+![](https://content.instructables.com/F5P/CNU6/JGGTUTLE/F5PCNU6JGGTUTLE.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=MjAxOC0wNC0yOSAxMTo1MDowNi4w)
+![](https://core-electronics.com.au/media/catalog/product/cache/d5cf359726a1656c2b36f3682d3bbc67/p/i/pir-camera-case-for-raspberry-pi-4-the-pi-hut-tph-062-40060389884099_700x.jpg)
 
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+The Yocto Project: https://www.yoctoproject.org/
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+## raspberry pi 4b:
+I'm gonna use a **BSP meta-raspberrypi layer** for building the target system image:
+<br /><br />https://docs.yoctoproject.org/bsp-guide/bsp.html#bsp-layers
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+Here is the checklist of the hardware I plan to purchase:
+1. https://www.raspberrypi.com/products/raspberry-pi-4-model-b/
+2. https://www.raspberrypi.com/products/camera-module-v2/
+3. https://www.raspberrypi.com/products/raspberry-pi-4-case-fan/
+4. https://randomnerdtutorials.com/raspberry-pi-detect-motion-pir-python/
+5. https://core-electronics.com.au/pir-camera-case-for-raspberry-pi-4-3.html
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+TBD
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+TBD
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+TBD
 
-# Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
 
 # Source Code Organization
-TBD: Modify the content below:
+Yocto Repository will be hosted at:
+<br /><br />https://github.com/cu-ecen-aeld/final-project-eduardpo
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+Eduard Polyakov (eduardpo)
 
 # Schedule Page
-Final Project Schedule Page: [schedule_page_link](https://github.com/users/eduardpo/projects/5/views/1)
+Final Project Schedule Page: 
+<br /><br />[schedule_page_link](https://github.com/users/eduardpo/projects/5/views/1)
