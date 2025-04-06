@@ -32,13 +32,13 @@ Here is the checklist of the hardware I plan to purchase:
 5. https://core-electronics.com.au/pir-camera-case-for-raspberry-pi-4-3.html
 
 # Open Source Projects Used
-TBD
+<br /><br />https://randomnerdtutorials.com/raspberry-pi-motion-detector-photo-capture/
 
 # Previously Discussed Content
-TBD
+Yocto project and build systems 
 
 # New Content
-TBD
+MQTT
 
 
 # Source Code Organization
