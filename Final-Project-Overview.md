@@ -21,8 +21,9 @@ The Yocto Project: https://www.yoctoproject.org/
 
 # Hardware Platform
 ## raspberry pi 4b:
-I'm gonna use a **BSP meta-raspberrypi layer** for building the target system image:
-<br /><br />https://docs.yoctoproject.org/bsp-guide/bsp.html#bsp-layers
+https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki
+<br /><br />I'm gonna use a **BSP meta-raspberrypi layer** for building the target system image:
+<br />https://docs.yoctoproject.org/bsp-guide/bsp.html#bsp-layers
 
 Here is the checklist of the hardware I plan to purchase:
 1. https://www.raspberrypi.com/products/raspberry-pi-4-model-b/
@@ -32,7 +33,8 @@ Here is the checklist of the hardware I plan to purchase:
 5. https://core-electronics.com.au/pir-camera-case-for-raspberry-pi-4-3.html
 
 # Open Source Projects Used
-<br /><br />https://randomnerdtutorials.com/raspberry-pi-motion-detector-photo-capture/
+<br />https://www.yoctoproject.org/
+<br />https://randomnerdtutorials.com/raspberry-pi-motion-detector-photo-capture/
 
 # Previously Discussed Content
 Yocto project and build systems 
