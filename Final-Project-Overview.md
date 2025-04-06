@@ -42,6 +42,8 @@ Yocto project and build systems
 # New Content
 MQTT
 
+# Shared Material
+N/A
 
 # Source Code Organization
 Yocto Repository will be hosted at:
