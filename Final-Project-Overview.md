@@ -48,7 +48,7 @@ N/A
 # Source Code Organization
 Yocto Layer Repository will be hosted at:
 <br /><br />https://github.com/cu-ecen-aeld/final-project-eduardpo
-Motion alert logic at:
+<br /><br />Motion alert logic at:
 <br /><br />https://github.com/eduardpo/motion-stream
 
 ## Team project members:
