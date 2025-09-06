@@ -2,7 +2,7 @@
 
 This page provide's an overview of <Eduard's> contribution to the AESD Final Project <Projectname>
 
-# Video Outline (TBD)
+# Video Outline
 See <TODO: insert link to video>
 
 The video demonstrates:
