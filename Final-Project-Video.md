@@ -6,9 +6,13 @@ This page provide's an overview of <Eduard's> contribution to the AESD Final Pro
 See <TODO: insert link to video>
 
 The video demonstrates:
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* The security camera setup integrates a Raspberry Pi and a PC which serves as the monitoring station.
+* The Raspberry Pi is connected to an official Raspberry Pi Camera and a PIR (Passive Infrared) sensor.
+* The Raspberry Pi Camera and PIR sensor are housed in a customized box with an added fan for cooling.
+* MQTT is the communication protocol used between the Raspberry Pi and the monitoring station.
+* A movement detection service runs on the Raspberry Pi, while an MQTT subscriber/listening service runs on the PC.
+* Once motion is detected by the PIR sensor, the Raspberry Pi sends an MQTT alert to the monitoring station along with the video stream.
+* Every time an alert is received, the listening service on the monitoring station plays the video stream.
 
 ## Challenges (TBD)
 My most difficult challenge when implementing this project were:
