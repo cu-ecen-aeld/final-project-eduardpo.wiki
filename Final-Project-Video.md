@@ -14,16 +14,16 @@ The video demonstrates:
 * Once motion is detected by the PIR sensor, the Raspberry Pi sends an MQTT alert to the monitoring station along with the video stream.
 * Every time an alert is received, the listening service on the monitoring station plays the video stream.
 
-## Challenges (TBD)
+## Challenges
 My most difficult challenge when implementing this project were:
-* Challenge 1
-* Challenge 2
-* ...
+* Integrating the IMX219 Camera Module with a Linux System (Yocto Build)
+* Gstreamer, libcamera integration
+* rpicam-apps usage
 
-## Lessons Learned (TBD)
+## Lessons Learned
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
+* How to emulate Raspberry Pi with Qemu/Yocto build
+* How to integrate and use Raspberry Pi multimedia
+* How the video pipeline works
 
 
