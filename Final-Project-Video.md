@@ -19,6 +19,7 @@ The video demonstrates:
 
 ## Challenges
 My most difficult challenge when implementing this project were:
+* Mounting the fan inside RPI case in the very limited space
 * Integrating the IMX219 Camera Module with a Linux System (Yocto Build)
 * Gstreamer, libcamera integration
 * rpicam-apps usage
