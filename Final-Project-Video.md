@@ -8,7 +8,7 @@ See <TODO: insert link to video>
 The video demonstrates:
 * The security camera setup that integrates a Raspberry Pi and a PC which serves as the monitoring station.
 * The Raspberry Pi is connected to an official Raspberry Pi Camera and a PIR (Passive Infrared) sensor.
-* The Raspberry Pi Camera and PIR sensor are housed in a customized RPI case with an added fan for cooling.
+* The Raspberry Pi along with Camera and PIR sensor are housed in a customized RPI case with an added fan for cooling.
 * MQTT is the communication protocol used between the Raspberry Pi and the monitoring station.
 * A movement detection service runs on the Raspberry Pi, and MQTT subscriber/listening service runs on the PC.
 * Once the motion is detected by the PIR sensor, the Raspberry Pi sends an MQTT alert to the monitoring station along with the video stream.
