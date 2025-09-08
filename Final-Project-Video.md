@@ -11,7 +11,8 @@ The video demonstrates:
 * The Raspberry Pi along with Camera and PIR sensor are housed in a customized RPI case with an added fan for cooling.
 * MQTT is the communication protocol used between the Raspberry Pi and the monitoring station.
 * A movement detection service runs on the Raspberry Pi, and MQTT subscriber/listening service runs on the PC.
-* Once the motion is detected by the PIR sensor, the Raspberry Pi sends an MQTT alert to the monitoring station along with the video stream.
+* Once the motion is detected by the PIR sensor, the movement detection service on Raspberry Pi sends an MQTT alert towards monitoring 
+  station along with the video stream.
 * Every time MQTT alert is received by monitoring station, the listening service plays the video stream for 30 seconds period.
 
 ## Challenges
