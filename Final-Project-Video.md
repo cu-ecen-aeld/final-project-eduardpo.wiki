@@ -11,7 +11,7 @@ The video demonstrates:
 * The Raspberry Pi along with Camera and PIR sensor are housed in a customized RPI case with an added fan for cooling.
 * MQTT is the communication protocol used between the Raspberry Pi and the monitoring station.
 * There are two main pices of SW: 
-  first is the movement detection service running on Raspberry Pi, with Linux built by means of Yocto project.
+  first is the movement detection service running on Raspberry Pi, with Linux built by means of Yocto project,
   second is a listening service subscribed to MQTT alerts which is running on PC with another Linux OS on it.
 * Once the motion is detected by the PIR sensor, the movement detection service on Raspberry Pi sends an MQTT alert towards monitoring 
   station along with the video stream.
