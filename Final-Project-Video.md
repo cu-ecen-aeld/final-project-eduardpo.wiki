@@ -14,7 +14,7 @@ The video demonstrates:
   first is the movement detection service running on Raspberry Pi, with Linux built by means of Yocto project,
   second is a listening service subscribed to MQTT alerts which is running on PC with another Linux OS on it.
 * Once the motion is detected by the PIR sensor, the movement detection service on Raspberry Pi sends an MQTT alert towards monitoring 
-  station along with the video stream.
+  station along with video stream.
 * Every time MQTT alert is received by monitoring station, the listening service plays the video stream for 30 seconds period.
 
 ## Challenges
