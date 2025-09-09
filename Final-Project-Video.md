@@ -3,7 +3,7 @@
 This page provide's an overview of <Eduard's> contribution to the AESD Final Project <Projectname>
 
 # Video Outline
-See https://drive.google.com/file/d/1V7DNqjobaTIAzQya0IdUDQUwB6ACIetO/view?usp=sharing
+#See:  https://drive.google.com/file/d/1V7DNqjobaTIAzQya0IdUDQUwB6ACIetO/view?usp=sharing
 
 The video demonstrates:
 * The security camera setup that integrates a Raspberry Pi and a PC which serves as the monitoring station.
