@@ -7,7 +7,7 @@ This page provide's an overview of <Eduard's> contribution to the AESD Final Pro
 https://drive.google.com/file/d/1V7DNqjobaTIAzQya0IdUDQUwB6ACIetO/view?usp=sharing
 
 The video demonstrates:
-* The security camera setup that integrates a Raspberry Pi and a PC which serves as the monitoring station.
+* Security camera setup that integrates a Raspberry Pi and a PC which serves as the monitoring station.
 * The Raspberry Pi is connected to an official Raspberry Pi Camera and a PIR (Passive Infrared) sensor.
 * The Raspberry Pi along with Camera and PIR sensor are housed in a customized RPI case with an added fan for cooling.
 * MQTT is the communication protocol used between the Raspberry Pi and the monitoring station.
